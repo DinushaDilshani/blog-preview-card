@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    .main-content {
+      display: grid;
+      justify-items: flex;
+      align-items: center;
+      gap: 20px;
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 10px;
+      border: 1px solid hsl(0, 0%, 7%);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      width: fit-content;
+    }
+    body {
+      background-color: hsl(47, 88%, 63%);
+    }
+    .main-photo2 {
+      width: 600px;
+    }
+    .learning-button {
+    background-color: #FFD700;   /* bright yellow */
+    color: #000000;              /* black text */
+    font-family: 'Figtree', sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;          /* rounded corners */
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.learning-button:hover {
+  background-color: #FFC107;   /* slightly darker yellow */
+  transform: scale(1.05);      /* subtle zoom effect */
+}
+  </style>
+</head>
+<body>
+<div id="main-container" class="main-content">
+  <div id="backgroundPhoto" class="main-photo">
+    <img src="./assets/images/illustration-article.svg" alt="background photo" class="main-photo2">
+  </div>
+  <div id="learning">
+    <button class="learning-button">Learning</button>
+  </div>
+  <div id="publishDate">
+    <p>Published 21 Dec 2023</p>
+  </div>
+  <div id="heading">
+    <h2>HTML & CSS foundations</h2>
+  </div>
+  <div id="description">
+    <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+</div>
+<div id="writerPhoto">
+  <img src="./assets/images/image-avatar.webp" alt="Writer photo">
+</div>
+<div id="writerName">
+  <p>Greg Hooper</p>
+</div>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/DinushaDilshani">Dinusha Dilshani</a>.
+  </footer>
+</body>
+</html>
